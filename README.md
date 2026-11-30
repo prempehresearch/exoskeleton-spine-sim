@@ -2,7 +2,7 @@
 
 Code, inputs, and simulation outputs for the manuscript:
 
-> Prempeh AGA, Jildeh TR. *Can a Passive Exoskeleton Protect the Orthopaedic Surgeon's Back? A Musculoskeletal Simulation of Lumbar Loading Across 15 Procedures.* (submitted)
+> Prempeh AGA, Jildeh TR. *Can a Passive Exoskeleton Protect the Orthopaedic Surgeon's Back? A Musculoskeletal Simulation Study.* (submitted)
 
 The model estimates L4-L5 compression in a standing surgeon with and without a passive back-support exoskeleton. Every number, table, and figure in the manuscript can be regenerated from this repository.
 
