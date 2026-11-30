@@ -1,5 +1,7 @@
 # Passive back-support exoskeleton and lumbar loading in orthopaedic surgeons
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24698496.svg)](https://doi.org/10.5281/zenodo.24698496)
+
 Code, inputs, and simulation outputs for the manuscript:
 
 > Prempeh AGA, Jildeh TR. *Can a Passive Exoskeleton Protect the Orthopaedic Surgeon's Back? A Musculoskeletal Simulation Study.* (submitted)
@@ -73,7 +75,7 @@ Code is released under the MIT License (see `LICENSE`). Simulation outputs in `r
 
 ## Citation
 
-If you use this code, please cite the manuscript above and this repository (see `CITATION.cff`).
+If you use this code, please cite the manuscript above and this repository (see `CITATION.cff`). The archived version used for the manuscript is v1.0.0, https://doi.org/10.5281/zenodo.24698497. The DOI https://doi.org/10.5281/zenodo.24698496 always resolves to the latest version.
 
 ## Contact
 

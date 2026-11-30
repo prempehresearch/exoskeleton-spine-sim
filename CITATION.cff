@@ -9,6 +9,7 @@ authors:
     given-names: "Toufic R."
     affiliation: "Department of Orthopaedic Surgery, Michigan State University"
 version: "1.0.0"
+doi: "10.5281/zenodo.24698496"
 date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/prempehresearch/exoskeleton-spine-sim"
